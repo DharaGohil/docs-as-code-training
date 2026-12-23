@@ -1,0 +1,26 @@
+site_name: Docs-as-Code Sandbox
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - search.suggest
+    - content.code.copy
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - Home: index.md
+  - Course:
+      - Module 1 - Setup & First Branch: course/module-1-setup.md
+      - Module 2 - Authoring in Plain Text: course/module-2-authoring.md
+      - Module 3 - Diffs & Pull Requests: course/module-3-pull-requests.md
+      - Module 4 - Automated Vale Linting: course/module-4-vale-linting.md
+      - Module 5 - Local Preview & Deploy: course/module-5-deploy.md
+  - Guides:
+      - Quickstart Template: guides/quickstart-template.md
+  - Resources:
+      - Self-Review Checklist: resources/self-review-checklist.md

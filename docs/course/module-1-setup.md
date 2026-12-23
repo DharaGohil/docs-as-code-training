@@ -26,7 +26,7 @@ With Docs-as-Code, documentation follows the same workflow as software:
 
 ## 3. Fork the Starter Repository
 
-1. Open the `docs-as-code-starter` repository page in your browser while signed in to GitHub.
+1. Open the [`docs-as-code-starter`](https://github.com/DharaGohil/docs-as-code-starter.git) repository page in your browser while signed in to GitHub.
 2. Click **Fork** in the top-right corner of the page.
 3. Leave the default repository name (`docs-as-code-starter`) and click **Create fork**.
 4. Wait until your browser loads `https://github.com<your-username>/docs-as-code-starter`.

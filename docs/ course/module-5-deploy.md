@@ -33,6 +33,6 @@ mkdocs serve
 
 ## Module 5 Checkpoint
 
-- `mkdocs serve` rendered your page, admonition box, and Mermaid diagram at `http://127.0.0`.
+- `mkdocs serve` rendered your page, admonition box, and Mermaid diagram at `http://127.0.0.1:8000`.
 - Your Pull Request is merged into `main`.
 - **Deploy Docs** succeeded and your live GitHub Pages URL loads cleanly.

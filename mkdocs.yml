@@ -15,6 +15,7 @@ markdown_extensions:
 nav:
   - Home: index.md
   - Course:
+      - Overview - Docs-as-Code Workflow: course/docs-as-code-workflow.md
       - Module 1 - Setup & First Branch: course/module-1-setup.md
       - Module 2 - Authoring in Plain Text: course/module-2-authoring.md
       - Module 3 - Diffs & Pull Requests: course/module-3-pull-requests.md
